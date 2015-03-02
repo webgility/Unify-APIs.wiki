@@ -2,8 +2,7 @@
 
 * [[Getting Started]] 
    
-* [[API Documentation]]
-  * [[Orders API]]
+* [[Orders API]]
 
 * [[HTTP Status Codes]]
 

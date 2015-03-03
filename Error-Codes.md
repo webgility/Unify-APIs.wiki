@@ -2,10 +2,18 @@ Whenever any error occurs in response to an API call, the response contains deta
 
 **Format**
 <br\>In case any error occurs in API call, the API response would be in below format:
-<br\>{"code": {Internal error code}, "message":"{Error message}", "moreInfo": "{URL to Documentation of Internal Error Code}"
+<br\>{
+<br\>"code": "{Internal error code}", 
+<br\>"message": "{Error message}", 
+<br\>"moreInfo": "{URL to Documentation of Internal Error Code}"
+<br\>}
 
-For e.g. <br\>If there is a validation error and 'Customer Id' could not be found then the API response would be as follows:
-<br\>{"code":"10013","message":"CustomerId not found.","moreInfo":"https://github.com/webgility/eCC-Cloud-APIs/wiki/error-codes#10013"}
+For e.g. If there is a validation error and 'Customer Id' could not be found then the API response would be as follows:
+<br\>{
+<br\>"code": "10013",
+<br\>"message": "CustomerId not found.",
+<br\>"moreInfo": "https://github.com/webgility/eCC-Cloud-APIs/wiki/error-codes#10013"
+<br\>}
 
 The details of all the possible Internal Error Codes is as given below.
 

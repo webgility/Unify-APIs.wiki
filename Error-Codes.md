@@ -1,11 +1,11 @@
-Whenever any error occurs in response to an API call, the response contains details of [HTTP error code](https://github.com/webgility/connect-v1.0/wiki/HTTP-Status-Codes) as well as Internal error code. 
+Whenever any error occurs in response to an API call, the response contains details of [HTTP error code](https://github.com/webgility/eCC-Cloud-APIs/wiki/HTTP-Status-Codes) as well as Internal error code. 
 
 **Format**
 <br\>In case any error occurs in API call, the API response would be in below format:
 <br\>{"code": {Internal error code}, "message":"{Error message}", "moreInfo": "{URL to Documentation of Internal Error Code}"
 
 For e.g. <br\>If there is a validation error and 'Customer Id' could not be found then the API response would be as follows:
-<br\>{"code":"10013","message":"CustomerId not found.","moreInfo":"https://developer.webgility.com/documentation/errors/10013"}
+<br\>{"code":"10013","message":"CustomerId not found.","moreInfo":"https://github.com/webgility/eCC-Cloud-APIs/wiki/error-codes#10013"}
 
 The details of all the possible Internal Error Codes is as given below.
 
@@ -283,42 +283,42 @@ The details of all the possible Internal Error Codes is as given below.
 <br/><br/> **Possible causes** 
 <br/> You have used invalid format for querying records 
 <br/><br/> **Possible solutions**
-<br/> Check the format and values used for querying and refer our [documentation](https://github.com/webgility/connect-v1.0/wiki/Filtering) for details. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
+<br/> Check the format and values used for querying. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10056
 **Message** <br/> Querying by {0} field is not supported.
 <br/><br/> **Possible causes** 
 <br/> You have queried by a field that is not supported by us 
 <br/><br/> **Possible solutions**
-<br/> Check the fields that we support for querying each of the Connect APIs. Refer our [documentation](https://github.com/webgility/connect-v1.0/wiki/Filtering) for details. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
+<br/> Check the fields that we support for querying each of the eCC Cloud APIs. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10057
 **Message** <br/> Sorting by {0} field is not supported.
 <br/><br/> **Possible causes** 
 <br/> You have requested to sort the response data by a field that is not supported by us 
 <br/><br/> **Possible solutions**
-<br/> Check the fields that we support for 'orderby' clause for each of the Connect APIs. Refer our [documentation](https://github.com/webgility/connect-v1.0/wiki/Pagination) for details. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
+<br/> Check the fields that we support for 'orderby' clause for each of the eCC Cloud APIs. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10058
 **Message** <br/> Limit value {0} is not supported. Limit value allowed between 1 to 100.
 <br/><br/> **Possible causes** 
 <br/> You have requested the size of data as more than 100 or less than 0
 <br/><br/> **Possible solutions**
-<br/> Enter a value between 0 and 100 for the 'limit' clause while retrieving data. Refer our [documentation](https://github.com/webgility/connect-v1.0/wiki/Pagination) for details. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
+<br/> Enter a value between 0 and 100 for the 'limit' clause while retrieving data. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10059
 **Message** <br/> You must enable shipping in your QuickBooks Online Company Preferences to post shipping charges.
 <br/><br/> **Possible causes** 
-<br/> You have not enabled shipping in Connect Sync Settings Configuration and are trying to post shipping charges for an order to QuickBooks Online 
+<br/> You have not enabled shipping in eCC Cloud Sync Settings Configuration and are trying to post shipping charges for an order to QuickBooks Online 
 <br/><br/> **Possible solutions**
-<br/> Go to the Connect Sync Settings Configuration screens and enable shipping. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
+<br/> Go to the eCC Cloud Sync Settings Configuration screens and enable shipping. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10060
 **Message** <br/> The email address field in this order is blank, where as you have selected 'YES' for 'To be emailed' in QuickBooks Sync Settings. To post this order change the setting to 'NO'.
 <br/><br/> **Possible causes** 
 <br/> You have provided blank email address field 
 <br/><br/> **Possible solutions**
-<br/> Check the EmailId field and send non-blank value or go to the Connect Sync Settings Configuration screens and select 'No' for 'To be emailed' field. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
+<br/> Check the EmailId field and send non-blank value or go to the eCC Cloud Sync Settings Configuration screens and select 'No' for 'To be emailed' field. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10062
 **Message** <br/>Your Xero Sync Settings are not properly configured. Go to your eCC Cloud account, re-connect to your Xero organization and configure the Xero Sync settings again.
@@ -365,9 +365,9 @@ The details of all the possible Internal Error Codes is as given below.
 ## 10068
 **Message** <br/> Item not found in Xero Organization. Go to the eCC Cloud dashboard, refresh Xero Sync Settings and try again to post the order.
 <br/><br/> **Possible causes** 
-<br/> The item is created in Xero Organization after the last data download in Connect
+<br/> The item is created in Xero Organization after the last data download in eCC Cloud
 <br/><br/> **Possible solutions**
-<br/> Refresh Xero Sync Settings so as latest data is downloaded in Connect and try again to post the order. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
+<br/> Refresh Xero Sync Settings so as latest data is downloaded in eCC Cloud and try again to post the order. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10069
 **Message** <br/> This Invoice # is already created in Xero. To post this order, you can change the option under 'Invoice # in Xero should be assigned by' to Xero sync settings in eCC Cloud.
@@ -463,9 +463,9 @@ The details of all the possible Internal Error Codes is as given below.
 ## 10082
 **Message** <br/> API request limit exceeded, please wait before retrying the API.
 <br/><br/> **Possible causes** 
-<br/> Your API request limit is exceeded 
+<br/> There is a daily limit of 1000 API calls that a provider can make against a particular Xero organisation in a rolling 24 hour period for each organisation connected to. If you exceed this rate limit you will receive this error 
 <br/><br/> **Possible solutions**
-<br/> 
+<br/> You can start making API calls after the start of next day
 
 ## 10990
 **Message** <br/> Message is displayed same as received from Accounting System.

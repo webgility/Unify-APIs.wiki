@@ -152,7 +152,7 @@ The details of all the possible Internal Error Codes is as given below.
 **Message** <br/> Invalid ManualJournalId. ManualJournalId should be a valid number for QuickBooks Online.
 
 ## 10034
-**Message** <br/> Invalid ManualJournalId. ManualJournalId should always be 36 charater long for Xero.
+**Message** <br/> Invalid ManualJournalId. ManualJournalId should always be 36 character long for Xero.
 
 ## 10035
 **Message** <br/> Invalid Journal LineAmountTypes. This must be either 'EXCLUSIVE', 'INCLUSIVE' or 'NOTAX'.
@@ -321,21 +321,21 @@ The details of all the possible Internal Error Codes is as given below.
 <br/> Check the EmailId field and send non-blank value or go to the Connect Sync Settings Configuration screens and select 'No' for 'To be emailed' field. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10062
-**Message** <br/>Your Xero Sync Settings are not properly configured. Re-connect to your Xero organization and configure the Xero Sync settings again.
+**Message** <br/>Your Xero Sync Settings are not properly configured. Go to your eCC Cloud account, re-connect to your Xero organization and configure the Xero Sync settings again.
 <br/><br/> **Possible causes** 
 <br/> Your Xero Sync Settings are not properly configured
 <br/><br/> **Possible solutions**
 <br/> Re-connect to your Xero organization and configure the Xero Sync settings again. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10063
-**Message** <br/> Your QuickBooks Sync Settings are not properly configured. Re-connect to your QuickBooks company file and configure the QB Sync settings again.
+**Message** <br/> Your QuickBooks Sync Settings are not properly configured. Go to your eCC Cloud account, re-connect to your QuickBooks company file and configure the QB Sync settings again.
 <br/><br/> **Possible causes** 
 <br/> Your QuickBooks Sync Settings are not properly configured
 <br/><br/> **Possible solutions**
 <br/> Re-connect to your QuickBooks company file and configure the QB Sync settings again. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10064
-**Message** <br/> Your QuickBooks seems to be disconnected. Re-connect to your QuickBooks company file and then try again.
+**Message** <br/> Your QuickBooks seems to be disconnected. Go to your eCC Cloud account, re-connect to your QuickBooks company file and then try again.
 <br/><br/> **Possible causes** 
 <br/> Your QuickBooks company file is disconnected
 <br/><br/> **Possible solutions**
@@ -349,7 +349,7 @@ The details of all the possible Internal Error Codes is as given below.
 <br/> Please upgrade your Xero pricing plan. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10066
-**Message** <br/> The access token has not been authorized or has been revoked by the user. Re-connect to your Xero organization and then try again.
+**Message** <br/> The access token has not been authorized or has been revoked by the user. Go to your eCC Cloud dashboard, disconnect your Xero organization and then connect to your Xero organization again.
 <br/><br/> **Possible causes** 
 <br/> The access token has not been authorized or has been revoked by the user
 <br/><br/> **Possible solutions**
@@ -363,35 +363,35 @@ The details of all the possible Internal Error Codes is as given below.
 <br/> Go to your Xero Organization settings and change the period lock date. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10068
-**Message** <br/> Item not found in Xero Organization. Refresh Xero Sync Settings and try again to post the order.
+**Message** <br/> Item not found in Xero Organization. Go to the eCC Cloud dashboard, refresh Xero Sync Settings and try again to post the order.
 <br/><br/> **Possible causes** 
 <br/> The item is created in Xero Organization after the last data download in Connect
 <br/><br/> **Possible solutions**
 <br/> Refresh Xero Sync Settings so as latest data is downloaded in Connect and try again to post the order. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10069
-**Message** <br/> This Invoice # is already created in Xero. To post this order, you can change the option under 'Invoice # in Xero should be assigned by' to Xero sync settings.
+**Message** <br/> This Invoice # is already created in Xero. To post this order, you can change the option under 'Invoice # in Xero should be assigned by' to Xero sync settings in eCC Cloud.
 <br/><br/> **Possible causes** 
 <br/> You are trying to create an Invoice with ID that is already created in Xero
 <br/><br/> **Possible solutions**
 <br/> Change the option under 'Invoice # in Xero should be assigned by' to Xero sync settings. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10070
-**Message** <br/> An error occurred in Xero as character limit for one or more order fields exceeded. Update the order data on store and then click Refresh button in Errors tab to sync again or contact Webgility Support team at developersupport@webgility.com.
+**Message** <br/> An error occurred in Xero as character limit for one or more order fields exceeded. Update the order data on store and then click Refresh button in Errors tab to sync again or contact Webgility Support team at support@webgility.com or (877) 753-5373 ext.3.
 <br/><br/> **Possible causes** 
 <br/> Character limit for one or more order fields exceeded
 <br/><br/> **Possible solutions**
 <br/> Update the order data on store and then click Refresh button in Errors tab to sync again. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10071
-**Message** <br/> Unable to process. Please try again or contact Support: developersupport@webgility.com or (877) 753-5373
+**Message** <br/> Unable to process. Please try again or contact Support: support@webgility.com or (877) 753-5373 ext.3.
 <br/><br/> **Possible causes** 
 <br/> Unable to process
 <br/><br/> **Possible solutions**
 <br/> Re-connect to your Accounting file and then try again. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10072
-**Message** <br/> {0} Please contact Support: developersupport@webgility.com or (877) 753-5373
+**Message** <br/> {0} Please contact Support: support@webgility.com or (877) 753-5373 ext.3.
 <br/><br/> **Possible causes** 
 <br/> Some issue has occurred at Accounting System end
 <br/><br/> **Possible solutions**
@@ -412,7 +412,7 @@ The details of all the possible Internal Error Codes is as given below.
 <br/> Please use a different CustomerId in Request data. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10075
-**Message** <br/> Your Xero Organization seems to be disconnected. Re-connect your Xero Organization and then try again.
+**Message** <br/> Your Xero Organization seems to be disconnected. Go to your eCC Cloud account, re-connect to your Xero Organization and then try again.
 <br/><br/> **Possible causes** 
 <br/> Your Xero Organization file is disconnected
 <br/><br/> **Possible solutions**
@@ -426,14 +426,14 @@ The details of all the possible Internal Error Codes is as given below.
 <br/> You can not re-post an order that is already posted to an Accounting System. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10077
-**Message** <br/> Error while creating new customer: QB Sync failed. The order can not be posted to QuickBooks as the Customer billing name is sent empty. You can either edit the Customer billing name in store or change your QB Sync settings for creating new customers.
+**Message** <br/> Error while creating new customer: QB Sync failed. The order can not be posted to QuickBooks as the Customer billing name is sent empty. You can either edit the Customer billing name in store or change your QB Sync settings for creating new customers in eCC Cloud Account.
 <br/><br/> **Possible causes** 
 <br/> You have provided blank Customer billing name
 <br/><br/> **Possible solutions**
 <br/> Either edit the Customer billing name in store or change your QB Sync settings for creating new customers. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10078
-**Message** <br/> Error while creating new contact: Xero Sync failed. The order can not be posted to Xero as the Customer billing name is sent empty. You can either edit the Customer billing name in store or change your Xero Sync settings for creating new contacts.
+**Message** <br/> Error while creating new contact: Xero Sync failed. The order can not be posted to Xero as the Customer billing name is sent empty. You can either edit the Customer billing name in store or change your Xero Sync settings for creating new contacts in eCC Cloud Account.
 <br/><br/> **Possible causes** 
 <br/> You have provided blank Customer billing name
 <br/><br/> **Possible solutions**
@@ -460,6 +460,13 @@ The details of all the possible Internal Error Codes is as given below.
 <br/><br/> **Possible solutions**
 <br/> Check the format and value of the specified field in Request data. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
+## 10082
+**Message** <br/> API request limit exceeded, please wait before retrying the API.
+<br/><br/> **Possible causes** 
+<br/> Your API request limit is exceeded 
+<br/><br/> **Possible solutions**
+<br/> 
+
 ## 10990
 **Message** <br/> Message is displayed same as received from Accounting System.
 <br/><br/> **Possible causes** 
@@ -468,4 +475,7 @@ The details of all the possible Internal Error Codes is as given below.
 <br/> Usually the error messages received from Accounting System are self-explanatory and include possible solution in the error message itself. Please follow the instructions given in the error message. If there is no instruction given in the error message or if the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 20061
-**Message** <br/> Unable to find your Connect Cloud account. Please contact Support: developersupport@webgility.com or (877) 753-5373
+**Message** <br/> Unable to find your eCC Cloud account. Please contact Support: support@webgility.com or (877) 753-5373 ext.3.
+
+## 20083
+**Message** <br/> You have reached the maximum limit for downloading orders into your eCC Cloud Trial account. Please purchase a paid subscription account to continue downloading. For any assistance, please reach us at support@webgility.com or (877) 753-5373 ext.3.

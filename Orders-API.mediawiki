@@ -492,7 +492,7 @@ The API interaction is used to post one of more orders to an Accounting System.
           "PostalCode": "52010",
           "Country": "USA"
          },
-      "OrderItems":
+      "OrderItems":[
          {
           "SKU":"103095",
           "Name":"Iphone",
@@ -502,6 +502,16 @@ The API interaction is used to post one of more orders to an Accounting System.
           "Quantity":"1",
           "Taxable": true
           },
+         {
+          "SKU":"103099",
+          "Name":"Iphone 5S",
+          "Description":"Iphone 5S White Color",
+          "UnitPrice":349.99,
+          "UnitCost":309.99,
+          "Quantity":"1",
+          "Taxable": true
+          }
+         ],
       "ShipmentStatus":"UNSHIPPED", 
       "ShipmentMethod":"Courier", 
       "ShipmentCarrier":"Fedex", 
@@ -512,7 +522,7 @@ The API interaction is used to post one of more orders to an Accounting System.
       "PaymentStatus":"PENDING", 
       "PaymentMethod":"Check/MoneyOrder", 
       "PaymentNotes":"test_id", 
-      "Notes":"test notes"    
+      "Notes":"test notes",    
       "Currency":"USD",
        }
   }

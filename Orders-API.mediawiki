@@ -382,34 +382,7 @@ API response returns the details of accounting transaction for all the orders in
 |-
 |}
 
-<br/>The <code>Items</code> field: <code>Items</code> gives details of all the items that are sent in POST request to Accounting System and has following properties:
-<br/>
-
-{| class="wikitable"
-|-
-| Field Name
-| Type
-| Description
-|-
-|<code>SKU</code>
-| string
-| SKU of the item sent in POST request that is a unique identifier 
-|-
-|<code>Name</code>
-| string
-| Name of the item sent in POST request
-|-
-|<code>ItemId</code>
-| integer
-| Identifer of the item in Accounting
-|-
-|<code>ItemStatus</code>
-| string
-| MATCHED, MAPPED, CREATED
-|-
-|}
-
-<br/>The <code>Customers</code> field: <code>Customers</code> gives details of all the customers that are sent in POST request to Accounting System and has following properties:
+<br/>The <code>Customer</code> field: <code>Customer</code> gives details of all the customers that are sent in POST request to Accounting System and has following properties:
 <br/>
 
 {| class="wikitable"
@@ -437,6 +410,33 @@ API response returns the details of accounting transaction for all the orders in
 | <code>CustomerStatus</code>
 | string
 | Customer status. Valid values = MATCHED, CREATED
+|-
+|}
+
+<br/>The <code>Items</code> field: <code>Items</code> gives details of all the items that are sent in POST request to Accounting System and has following properties:
+<br/>
+
+{| class="wikitable"
+|-
+| Field Name
+| Type
+| Description
+|-
+|<code>SKU</code>
+| string
+| SKU of the item sent in POST request that is a unique identifier 
+|-
+|<code>Name</code>
+| string
+| Name of the item sent in POST request
+|-
+|<code>ItemId</code>
+| integer
+| Identifer of the item in Accounting
+|-
+|<code>ItemStatus</code>
+| string
+| MATCHED, MAPPED, CREATED
 |-
 |}
 

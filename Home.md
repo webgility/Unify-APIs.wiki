@@ -1,6 +1,8 @@
-Welcome to eCC Cloud.
+Welcome to eCC Cloud APIs.
 
-You can use eCC Cloud APIs to integrate your eCommerce store with multiple accounting systems (QuickBooks Online and Xero). 
+[eCC Cloud](http://www.webgility.com/ecc-cloud/) is a web-based application to sync financial data of eCommerce stores with multiple accounting systems (QuickBooks Online and Xero). It is compatible with more than 30 [shopping carts and marketplace platforms](https://help.webgility.com/hc/en-us/articles/202812806-eCC-Cloud-Shopping-Cart-Compatibility).  
+
+You can also use eCC Cloud APIs to integrate your store with Accounting System if you have your own custom-coded online store instead of store built on any third-party e-commerce platform. Go to our [Helpdesk](https://help.webgility.com/hc/en-us/sections/200612777--Custom-Store-with-eCC-Cloud) to learn more.
 
 Since our REST APIs are based on open standards, you can use any programming language to access them. The eCC Cloud REST APIs provide access to resources (data entities) via URI paths. To use our REST APIs, your application will make HTTP requests and parse the responses. The eCC Cloud REST APIs use JSON as their communication format, and the standard HTTP methods like GET, PUT, POST and DELETE.
 

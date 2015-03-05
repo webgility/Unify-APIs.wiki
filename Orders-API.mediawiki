@@ -552,3 +552,37 @@ The API interaction is used to post one of more orders to an Accounting System.
        }
   }
   
+
+{
+  "Orders": {
+    "OrderId": "101",
+    "Transactions": {
+      "TransactionId": "5",
+      "TransactionNumber": "1005",
+      "Type": "Sales Receipt",
+      "UpdatedAt": "2015-03-04T05:05:07Z",
+      "CreatedAt": "2015-03-04T05:05:07Z"
+    },
+    "Customer": {
+      "CustomerId": "5",
+      "FirstName": "Shivpal",
+      "LastName": "Raghuwanshi",
+      "CustomerStatus": "CREATED"
+    },
+    "Items": [
+      {
+        "SKU": "Book2",
+        "Name": "Tech Book 2",
+        "ItemId": "27",
+        "ItemStatus": "CREATED"
+      },
+      {
+        "SKU": "Book1",
+        "Name": "Novel Book 1",
+        "ItemId": "28",
+        "ItemStatus": "CREATED"
+      }
+    ],
+    "ResponseAt": "2015-03-04T11:05:02.6748362Z"
+  }
+}

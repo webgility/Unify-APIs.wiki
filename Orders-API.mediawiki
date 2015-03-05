@@ -337,25 +337,17 @@ API response returns the details of accounting transaction for all the orders in
 | reference type
 | Details of transactions that are created in Accounting System. See below for the layout of Transactions
 |-
+|<code>Customer</code>
+| reference type
+| Details of customer(s) sent in POST request. See below for the layout of Customers
+|-
 |<code>Items</code>
 | reference type
 | Details of items sent in POST request. See below for the layout of Items
 |-
-|<code>Customers</code>
-| reference type
-| Details of customer(s) sent in POST request. See below for the layout of Customers
-|-
 | <code>ResponseAt</code>
 | datetime
 | UTC timestamp when the response is sent by the server
-|-
-| <code>CreatedAt</code>
-| datetime
-| UTC timestamp of created date of transaction
-|-
-| <code>UpdatedAt</code>
-| datetime
-| UTC timestamp of last update to transaction
 |-
 |} 
 
@@ -379,6 +371,14 @@ API response returns the details of accounting transaction for all the orders in
 |<code>Type</code>
 | string
 | Type of transaction created in the Accounting System. Valid values: Invoice, SalesReceipt, Payment, CreditMemo
+|-
+| <code>UpdatedAt</code>
+| datetime
+| UTC timestamp of last update to transaction
+|-
+| <code>CreatedAt</code>
+| datetime
+| UTC timestamp of created date of transaction
 |-
 |}
 
@@ -530,15 +530,10 @@ The API interaction is used to post one of more orders to an Accounting System.
           "TransactionId": "69",
           "TransactionNumber": "INV-0042",
           "Type": "Invoice"
+          "UpdatedAt": "2013-12-26T01:04:21.707"
+          "CreatedAt": "2009-05-14T01:44:26.747",
           },
-       "Items":
-         {
-          "SKU": "19",
-          "Name": "Merino-2011-L",
-          "ItemId": "238",
-          "ItemStatus": "CREATED"
-          },
-      "Customers":
+      "Customer":
          {
          "CustomerId": "1",
          "FirstName": "John",
@@ -546,43 +541,21 @@ The API interaction is used to post one of more orders to an Accounting System.
          "CompanyName": "ABC Pvt Ltd",
          "CustomerStatus": "CREATED"
           },
+       "Items":
+        [
+         {
+          "SKU": "19",
+          "Name": "Merino-2011-L",
+          "ItemId": "238",
+          "ItemStatus": "CREATED"
+          },
+         {
+          "SKU": "20",
+          "Name": "Merino-2012",
+          "ItemId": "241",
+          "ItemStatus": "CREATED"
+          },
+         ]
       "ResponseAt": "2014-02-28T16:15:14.261",
-      "CreatedAt": "2009-05-14T01:44:26.747",
-      "UpdatedAt": "2013-12-26T01:04:21.707"
        }
-  }
-  
-
-{
-  "Orders": {
-    "OrderId": "101",
-    "Transactions": {
-      "TransactionId": "5",
-      "TransactionNumber": "1005",
-      "Type": "Sales Receipt",
-      "UpdatedAt": "2015-03-04T05:05:07Z",
-      "CreatedAt": "2015-03-04T05:05:07Z"
-    },
-    "Customer": {
-      "CustomerId": "5",
-      "FirstName": "Shivpal",
-      "LastName": "Raghuwanshi",
-      "CustomerStatus": "CREATED"
-    },
-    "Items": [
-      {
-        "SKU": "Book2",
-        "Name": "Tech Book 2",
-        "ItemId": "27",
-        "ItemStatus": "CREATED"
-      },
-      {
-        "SKU": "Book1",
-        "Name": "Novel Book 1",
-        "ItemId": "28",
-        "ItemStatus": "CREATED"
-      }
-    ],
-    "ResponseAt": "2015-03-04T11:05:02.6748362Z"
-  }
-}
+  } 

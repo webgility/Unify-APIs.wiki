@@ -34,11 +34,6 @@ As request parameter, the details of order(s) that need to be posted to an Accou
 |Unique identifier for order for the purposes of API call
 |Yes
 |-
-|<code>OrderNumber</code>
-|integer
-|Unique identifier for order as placed by original customer
-|Yes
-|-
 |<code>OrderDate</code>
 |datetime
 |Date the order was placed
@@ -292,6 +287,11 @@ Optional. Will be used in future for additional transaction options.
 | string
 | Item name
 | Yes
+|-
+| <code>Option</code>
+| string
+| Option
+| No
 |-
 | <code>Description</code>
 | string

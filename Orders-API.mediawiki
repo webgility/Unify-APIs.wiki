@@ -455,7 +455,6 @@ The API interaction is used to post one of more orders to an Accounting System.
     "Orders":
        {
       "OrderId": "123",
-      "OrderNumber": "21",
       "OrderDate": "2013-12-26T01:04:21.707",
       "Customer":
          {

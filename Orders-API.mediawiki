@@ -523,7 +523,7 @@ The API interaction is used to post one of more orders to an Accounting System.
     "Notes": "My Notes",
     "Currency": "USD"
   }
-}
+ }
 
 '''Sample Response'''
  

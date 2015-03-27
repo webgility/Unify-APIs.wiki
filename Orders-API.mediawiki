@@ -451,107 +451,102 @@ The API interaction is used to post one of more orders to an Accounting System.
 
 '''Sample Request'''
   
-  {
-    "Orders":
-       {
-      "OrderId": "123",
-      "OrderDate": "2013-12-26T01:04:21.707",
-      "Customer":
-         {
-          "FirstName": "Dan",
-          "LastName": "Scheffler",
-          "CompanyName": "ABC Corp.",
-          "EmailAddress": "dans@abc.com"
-          },
-      "BillingAddress":
-         {
-          "FirstName": "Webgility",
-          "LastName": "Inc",
-          "FullPhoneNumber": "717-567-2378",
-          "AddressLine1": "Webgility, Inc.",
-          "AddressLine2": "301",
-          "AddressLine3": "Howard Street",
-          "AddressLine4": "Ste 950",
-          "City": "San Francisco",
-          "Region": "CA",
-          "PostalCode": "94105",
-          "Country": "USA"
-          },
-      "ShippingAddress":
-         {
-          "FirstName": "Dan",
-          "LastName": "Scheffler",
-          "FullPhoneNumber": "987-456-8765",
-          "AddressLine1": "516-520",
-          "AddressLine2": "Main Street",
-          "AddressLine3": "Near Central Park",
-          "AddressLine4": "Opposite Rio Cafe",
-          "City": "NYC",
-          "Region": "NY",
-          "PostalCode": "52010",
-          "Country": "USA"
-         },
-      "OrderItems":[
-         {
-          "SKU":"103095",
-          "Name":"Iphone",
-          "Description":"Iphone 3 Black Color",
-          "UnitPrice":189.99,
-          "UnitCost":149.99,
-          "Quantity":"1",
-          "Taxable": true
-          },
-         {
-          "SKU":"103099",
-          "Name":"Iphone 5S",
-          "Description":"Iphone 5S White Color",
-          "UnitPrice":349.99,
-          "UnitCost":309.99,
-          "Quantity":"1",
-          "Taxable": true
-          }
-         ],
-      "ShipmentStatus":"UNSHIPPED", 
-      "ShipmentMethod":"Courier", 
-      "ShipmentCarrier":"Fedex", 
-      "ShippingCharges":0.00, 
-      "TotalDiscounts":"0.00",
-      "TotalTax":"11.57",
-      "TotalAmount:"189.99",
-      "PaymentStatus":"PENDING", 
-      "PaymentMethod":"Check/MoneyOrder", 
-      "PaymentNotes":"test_id", 
-      "Notes":"test notes",    
-      "Currency":"USD",
-       }
+ {
+  "Orders": {
+    "OrderId": "1010",
+    "OrderDate": "2014-08-20",
+    "Customer": {
+      "FirstName": "Dan",
+      "LastName": "Scheffler",
+      "CompanyName": "ABC Corp.",
+      "EmailAddress": "dans@abc.com"
+    },
+    "BillingAddress": {
+      "FirstName": "Webgility",
+      "LastName": "Inc",
+      "FullPhoneNumber": "999999999",
+      "AddressLine1": "2703 Town Center Lane",
+      "AddressLine2": "Add2",
+      "AddressLine3": "Add3",
+      "AddressLine4": "Add4",
+      "City": "Sunnyvale",
+      "Region": "South",
+      "PostalCode": "940862",
+      "Country": "US"
+    },
+    "ShippingAddress": {
+      "FirstName": "Dan",
+      "LastName": "Scheffler",
+      "FullPhoneNumber": "888888888",
+      "AddressLine1": "511 Willson Lane",
+      "AddressLine2": "Add2",
+      "AddressLine3": "Add3",
+      "AddressLine4": "AAA",
+      "City": "Franklin",
+      "Region": "Central",
+      "PostalCode": "85061",
+      "Country": "US"
+    },
+    "OrderItems": [
+      {
+        "SKU": "Book1",
+        "Name": "Novel Book 1",
+        "Option": "N1",
+        "Description": "Qwertyuiop",
+        "UnitPrice": 10,
+        "UnitCost": 5,
+        "Quantity": 1,
+        "Taxable": false
+      },
+      {
+        "SKU": "Book2",
+        "Name": "Tech Book 2",
+        "Option": "T1",
+        "Description": "WE22222",
+        "UnitPrice": 10,
+        "UnitCost": 5,
+        "Quantity": 1,
+        "Taxable": false
+      }
+    ],
+    "ShipmentStatus": "Shipped",
+    "ShipmentMethod": "FedEx",
+    "ShipmentCarrier": "Overnight",
+    "ShippingCharges": 10,
+    "ShippingCost": 10,
+    "TotalDiscounts": 5,
+    "TotalTax": 5,
+    "TotalAmount": 30,
+    "PaymentStatus": "Paid",
+    "PaymentMethod": "Check",
+    "PaymentNotes": "My Payment",
+    "Notes": "My Notes",
+    "Currency": "USD"
   }
- 
+}
+
 '''Sample Response'''
  
  HTTP/1.1 200 OK
   
   {
-    "Orders":
-       {
+    "Orders": {
        "OrderId": "123",
-       "Transactions":
-         {
+       "Transactions": {
           "TransactionId": "69",
           "TransactionNumber": "INV-0042",
-          "Type": "Invoice"
-          "UpdatedAt": "2013-12-26T01:04:21.707"
-          "CreatedAt": "2009-05-14T01:44:26.747",
+          "Type": "Invoice",
+          "UpdatedAt": "2013-12-26T01:04:21.707",
+          "CreatedAt": "2009-05-14T01:44:26.747"
           },
-      "Customer":
-         {
+      "Customer": {
          "CustomerId": "1",
          "FirstName": "John",
          "LastName": "Williams",
          "CompanyName": "ABC Pvt Ltd",
          "CustomerStatus": "CREATED"
           },
-       "Items":
-        [
+       "Items": [
          {
           "SKU": "19",
           "Name": "Merino-2011-L",
@@ -563,8 +558,8 @@ The API interaction is used to post one of more orders to an Accounting System.
           "Name": "Merino-2012",
           "ItemId": "241",
           "ItemStatus": "CREATED"
-          },
-         ]
+          }
+         ],
       "ResponseAt": "2014-02-28T16:15:14.261",
        }
   } 

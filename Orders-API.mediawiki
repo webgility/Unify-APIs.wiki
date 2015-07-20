@@ -6,7 +6,7 @@
 {| class="wikitable"
 |-
 | URL
-| https://ecc.webgility.com/api/orders
+| https://ecc.webgility.com/API/api/orders
 |-
 | Methods Supported
 | POST
@@ -447,7 +447,7 @@ The API interaction is used to post one of more orders to an Accounting System.
 
 '''Request'''
 
- POST ecc.webgility.com/api/orders
+ POST ecc.webgility.com/API/api/orders
 
 '''Sample Request'''
   

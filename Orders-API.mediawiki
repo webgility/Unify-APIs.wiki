@@ -176,10 +176,6 @@ Optional. Will be used in future for additional transaction options.
 | string
 | Last name for billing address
 |-
-| <code>FullPhoneNumber</code>
-| string
-| Complete phone number for billing address
-|-
 | <code>AddressLine1</code>
 | string
 | AddressLine1
@@ -230,10 +226,6 @@ Optional. Will be used in future for additional transaction options.
 | <code>LastName</code>
 | string
 | Last name for shipping address
-|-
-| <code>FullPhoneNumber</code>
-| string
-| Complete phone number for shipping address
 |-
 | <code>AddressLine1</code>
 | string
@@ -288,11 +280,6 @@ Optional. Will be used in future for additional transaction options.
 | Item name
 | Yes
 |-
-| <code>Option</code>
-| string
-| Option
-| No
-|-
 | <code>Description</code>
 | string
 | Item description
@@ -309,7 +296,7 @@ Optional. Will be used in future for additional transaction options.
 | No
 |-
 | <code>Quantity</code>
-| integer
+| double
 | Quantity of the item sold
 | Yes
 |-
@@ -464,7 +451,6 @@ The API interaction is used to post one of more orders to an Accounting System.
     "BillingAddress": {
       "FirstName": "Webgility",
       "LastName": "Inc",
-      "FullPhoneNumber": "999999999",
       "AddressLine1": "2703 Town Center Lane",
       "AddressLine2": "Add2",
       "AddressLine3": "Add3",
@@ -477,7 +463,6 @@ The API interaction is used to post one of more orders to an Accounting System.
     "ShippingAddress": {
       "FirstName": "Dan",
       "LastName": "Scheffler",
-      "FullPhoneNumber": "888888888",
       "AddressLine1": "511 Willson Lane",
       "AddressLine2": "Add2",
       "AddressLine3": "Add3",
@@ -491,7 +476,6 @@ The API interaction is used to post one of more orders to an Accounting System.
       {
         "SKU": "Book1",
         "Name": "Novel Book 1",
-        "Option": "N1",
         "Description": "Qwertyuiop",
         "UnitPrice": 10,
         "UnitCost": 5,
@@ -501,7 +485,6 @@ The API interaction is used to post one of more orders to an Accounting System.
       {
         "SKU": "Book2",
         "Name": "Tech Book 2",
-        "Option": "T1",
         "Description": "WE22222",
         "UnitPrice": 10,
         "UnitCost": 5,

@@ -47,12 +47,12 @@ As request parameter, the details of order(s) that need to be posted to an Accou
 |<code>BillingAddress</code>
 | reference type
 | Address associated with the payment. See below for the layout of billing address
-| No
+| Node is mandatory though all fields are optional
 |-
 |<code>ShippingAddress</code>
 | reference type
 | Address for the shipment. See below for the layout of shipping address
-| No
+| Node is mandatory though all fields are optional
 |-
 |<code>OrderItems</code>
 | reference type
@@ -167,46 +167,57 @@ Optional. Will be used in future for additional transaction options.
 | Field Name
 | Type
 | Description
+| Required
 |-
 | <code>FirstName</code>
 | string
 | First name for billing address 
+| No
 |-
 | <code>LastName</code>
 | string
 | Last name for billing address
+| No
 |-
 | <code>AddressLine1</code>
 | string
 | AddressLine1
+| No
 |-
 | <code>AddressLine2</code>
 | string
 | AddressLine2
+| No
 |-
 | <code>AddressLine3</code>
 | string
 | AddressLine3
+| No
 |-
 | <code>AddressLine4</code>
 | string
 | AddressLine4
+| No
 |-
 | <code>City</code>
 | string
 | City
+| No
 |-
 | <code>Region</code>
 | string
 | Region
+| No
 |-
 | <code>PostalCode</code>
 | string
 | PostalCode
+| No
 |-
 | <code>Country</code>
 | string
 | Country
+| No
 |-
 |}
 
@@ -218,46 +229,57 @@ Optional. Will be used in future for additional transaction options.
 | Field Name
 | Type
 | Description
+| Required
 |-
 | <code>FirstName</code>
 | string
 | First name for shipping address 
+| No
 |-
 | <code>LastName</code>
 | string
 | Last name for shipping address
+| No
 |-
 | <code>AddressLine1</code>
 | string
 | AddressLine1
+| No
 |-
 | <code>AddressLine2</code>
 | string
 | AddressLine2
+| No
 |-
 | <code>AddressLine3</code>
 | string
 | AddressLine3
+| No
 |-
 | <code>AddressLine4</code>
 | string
 | AddressLine4
+| No
 |-
 | <code>City</code>
 | string
 | City
+| No
 |-
 | <code>Region</code>
 | string
 | Region
+| No
 |-
 | <code>PostalCode</code>
 | string
 | PostalCode
+| No
 |-
 | <code>Country</code>
 | string
 | Country
+| No
 |-
 |}
 
@@ -283,7 +305,7 @@ Optional. Will be used in future for additional transaction options.
 | <code>Description</code>
 | string
 | Item description
-| No
+| Yes
 |-
 | <code>UnitPrice</code>
 | double

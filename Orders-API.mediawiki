@@ -47,7 +47,7 @@ As request parameter, the details of order(s) that need to be posted to an Accou
 |<code>BillingAddress</code>
 | reference type
 | Address associated with the payment. See below for the layout of billing address
-| Node is mandatory though all fields are optional
+| Some fields are mandatory. See below for details
 |-
 |<code>ShippingAddress</code>
 | reference type
@@ -172,12 +172,12 @@ Optional. Will be used in future for additional transaction options.
 | <code>FirstName</code>
 | string
 | First name for billing address 
-| No
+| Yes
 |-
 | <code>LastName</code>
 | string
 | Last name for billing address
-| No
+| Yes
 |-
 | <code>AddressLine1</code>
 | string

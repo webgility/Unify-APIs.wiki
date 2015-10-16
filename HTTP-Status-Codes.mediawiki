@@ -1,4 +1,4 @@
-This page provides HTTP status code explanations returned by eCC Cloud API for every request. They each consist of a three digit numerical code and a text description (the text description is simply advisory, and may be translated to other languages). For a general overview, or if you encounter codes not documented here, see the WWW3 organization’s [http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html Hypertext Transfer Protocol].
+This page provides HTTP status code explanations returned by Unify API for every request. They each consist of a three digit numerical code and a text description (the text description is simply advisory, and may be translated to other languages). For a general overview, or if you encounter codes not documented here, see the WWW3 organization’s [http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html Hypertext Transfer Protocol].
 
 '''Success Codes - 2xx''' 
 {| class="wikitable"

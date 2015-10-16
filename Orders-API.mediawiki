@@ -568,3 +568,26 @@ The API interaction is used to post one of more orders to an Accounting System.
       "ResponseAt": "2014-02-28T16:15:14.261",
        }
   } 
+
+<h2> Sample PHP Code </h2>
+ 
+ <?php
+ $url = 'https://unify.webgility.com/api/api/Orders';
+ $Token='ZWNjLndlYmdpbGl0eS5jb218YTQ5NGE2NTYxNjkxZGNhOTEyZGY5MWVjOTViNjg0ZGV8cHJhZ2F0aXIrdGVzdDgxMUB3ZWJnaWxpdHkuY29tfDQxNjUzfDE6';
+ $data = '{xxxxxxxxxxxxxxx}'; //JSON string
+ $ch = curl_init();
+ curl_setopt($ch, CURLOPT_URL,$url);
+ curl_setopt($ch, CURLOPT_TIMEOUT, 30000); //timeout after 30 seconds
+ curl_setopt($ch, CURLOPT_RETURNTRANSFER,1);
+ curl_setopt($ch, CURLOPT_HTTPAUTH, CURLAUTH_BASIC);
+ curl_setopt($ch, CURLOPT_USERPWD, $Token);
+ curl_setopt($ch, CURLOPT_POSTFIELDS,$data);
+ curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+ curl_setopt($ch, CURLOPT_HTTPHEADER, array(
+ 'Content-Type: application/json',
+ 'Token: ' . $Token
+ ));
+ $status_code = curl_getinfo($ch, CURLINFO_HTTP_CODE);   //get status code
+ $result=curl_exec ($ch);
+ curl_close ($ch);
+ ?>

@@ -1,4 +1,4 @@
-Whenever any error occurs in response to an API call, the response contains details of [HTTP error code](https://github.com/webgility/eCC-Cloud-APIs/wiki/HTTP-Status-Codes) as well as Internal error code. 
+Whenever any error occurs in response to an API call, the response contains details of [HTTP error code](https://github.com/webgility/Unify-APIs/wiki/HTTP-Status-Codes) as well as Internal error code. 
 
 **Format**
 <br\>In case any error occurs in API call, the API response would be in below format:
@@ -12,7 +12,7 @@ For e.g. If there is a validation error and 'Customer Id' could not be found the
 <br\>{
 <br\>"code": "10013",
 <br\>"message": "CustomerId not found.",
-<br\>"moreInfo": "https://github.com/webgility/eCC-Cloud-APIs/wiki/error-codes#10013"
+<br\>"moreInfo": "https://github.com/webgility/Unify-APIs/wiki/error-codes#10013"
 <br\>}
 
 The details of all the possible Internal Error Codes is as given below.
@@ -298,14 +298,14 @@ The details of all the possible Internal Error Codes is as given below.
 <br/><br/> **Possible causes** 
 <br/> You have queried by a field that is not supported by us 
 <br/><br/> **Possible solutions**
-<br/> Check the fields that we support for querying each of the eCC Cloud APIs. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
+<br/> Check the fields that we support for querying each of the Unify APIs. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10057
 **Message** <br/> Sorting by {0} field is not supported.
 <br/><br/> **Possible causes** 
 <br/> You have requested to sort the response data by a field that is not supported by us 
 <br/><br/> **Possible solutions**
-<br/> Check the fields that we support for 'orderby' clause for each of the eCC Cloud APIs. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
+<br/> Check the fields that we support for 'orderby' clause for each of the Unify APIs. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10058
 **Message** <br/> Limit value {0} is not supported. Limit value allowed between 1 to 100.
@@ -317,33 +317,33 @@ The details of all the possible Internal Error Codes is as given below.
 ## 10059
 **Message** <br/> You must enable shipping in your QuickBooks Online Company Preferences to post shipping charges.
 <br/><br/> **Possible causes** 
-<br/> You have not enabled shipping in eCC Cloud Sync Settings Configuration and are trying to post shipping charges for an order to QuickBooks Online 
+<br/> You have not enabled shipping in Unify Sync Settings Configuration and are trying to post shipping charges for an order to QuickBooks Online 
 <br/><br/> **Possible solutions**
-<br/> Go to the eCC Cloud Sync Settings Configuration screens and enable shipping. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
+<br/> Go to the Unify Sync Settings Configuration screens and enable shipping. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10060
 **Message** <br/> The email address field in this order is blank, where as you have selected 'YES' for 'To be emailed' in QuickBooks Sync Settings. To post this order change the setting to 'NO'.
 <br/><br/> **Possible causes** 
 <br/> You have provided blank email address field 
 <br/><br/> **Possible solutions**
-<br/> Check the EmailId field and send non-blank value or go to the eCC Cloud Sync Settings Configuration screens and select 'No' for 'To be emailed' field. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
+<br/> Check the EmailId field and send non-blank value or go to the Unify Sync Settings Configuration screens and select 'No' for 'To be emailed' field. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10062
-**Message** <br/>Your Xero Sync Settings are not properly configured. Go to your eCC Cloud account, re-connect to your Xero organization and configure the Xero Sync settings again.
+**Message** <br/>Your Xero Sync Settings are not properly configured. Go to your Unify account, re-connect to your Xero organization and configure the Xero Sync settings again.
 <br/><br/> **Possible causes** 
 <br/> Your Xero Sync Settings are not properly configured
 <br/><br/> **Possible solutions**
 <br/> Re-connect to your Xero organization and configure the Xero Sync settings again. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10063
-**Message** <br/> Your QuickBooks Sync Settings are not properly configured. Go to your eCC Cloud account, re-connect to your QuickBooks company file and configure the QB Sync settings again.
+**Message** <br/> Your QuickBooks Sync Settings are not properly configured. Go to your Unify account, re-connect to your QuickBooks company file and configure the QB Sync settings again.
 <br/><br/> **Possible causes** 
 <br/> Your QuickBooks Sync Settings are not properly configured
 <br/><br/> **Possible solutions**
 <br/> Re-connect to your QuickBooks company file and configure the QB Sync settings again. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10064
-**Message** <br/> Your QuickBooks seems to be disconnected. Go to your eCC Cloud account, re-connect to your QuickBooks company file and then try again.
+**Message** <br/> Your QuickBooks seems to be disconnected. Go to your Unify account, re-connect to your QuickBooks company file and then try again.
 <br/><br/> **Possible causes** 
 <br/> Your QuickBooks company file is disconnected
 <br/><br/> **Possible solutions**
@@ -357,7 +357,7 @@ The details of all the possible Internal Error Codes is as given below.
 <br/> Please upgrade your Xero pricing plan. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10066
-**Message** <br/> The access token has not been authorized or has been revoked by the user. Go to your eCC Cloud dashboard, disconnect your Xero organization and then connect to your Xero organization again.
+**Message** <br/> The access token has not been authorized or has been revoked by the user. Go to your Unify dashboard, disconnect your Xero organization and then connect to your Xero organization again.
 <br/><br/> **Possible causes** 
 <br/> The access token has not been authorized or has been revoked by the user
 <br/><br/> **Possible solutions**
@@ -371,14 +371,14 @@ The details of all the possible Internal Error Codes is as given below.
 <br/> Go to your Xero Organization settings and change the period lock date. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10068
-**Message** <br/> Item not found in Xero Organization. Go to the eCC Cloud dashboard, refresh Xero Sync Settings and try again to post the order.
+**Message** <br/> Item not found in Xero Organization. Go to the Unify dashboard, refresh Xero Sync Settings and try again to post the order.
 <br/><br/> **Possible causes** 
-<br/> The item is created in Xero Organization after the last data download in eCC Cloud
+<br/> The item is created in Xero Organization after the last data download in Unify
 <br/><br/> **Possible solutions**
-<br/> Refresh Xero Sync Settings so as latest data is downloaded in eCC Cloud and try again to post the order. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
+<br/> Refresh Xero Sync Settings so as latest data is downloaded in Unify and try again to post the order. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10069
-**Message** <br/> This Invoice # is already created in Xero. To post this order, you can change the option under 'Invoice # in Xero should be assigned by' to Xero sync settings in eCC Cloud.
+**Message** <br/> This Invoice # is already created in Xero. To post this order, you can change the option under 'Invoice # in Xero should be assigned by' to Xero sync settings in Unify.
 <br/><br/> **Possible causes** 
 <br/> You are trying to create an Invoice with ID that is already created in Xero
 <br/><br/> **Possible solutions**
@@ -420,7 +420,7 @@ The details of all the possible Internal Error Codes is as given below.
 <br/> Please use a different CustomerId in Request data. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10075
-**Message** <br/> Your Xero Organization seems to be disconnected. Go to your eCC Cloud account, re-connect to your Xero Organization and then try again.
+**Message** <br/> Your Xero Organization seems to be disconnected. Go to your Unify account, re-connect to your Xero Organization and then try again.
 <br/><br/> **Possible causes** 
 <br/> Your Xero Organization file is disconnected
 <br/><br/> **Possible solutions**
@@ -434,14 +434,14 @@ The details of all the possible Internal Error Codes is as given below.
 <br/> You can not re-post an order that is already posted to an Accounting System. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10077
-**Message** <br/> Error while creating new customer: QB Sync failed. The order can not be posted to QuickBooks as the Customer billing name is sent empty. You can either edit the Customer billing name in store or change your QB Sync settings for creating new customers in eCC Cloud Account.
+**Message** <br/> Error while creating new customer: QB Sync failed. The order can not be posted to QuickBooks as the Customer billing name is sent empty. You can either edit the Customer billing name in store or change your QB Sync settings for creating new customers in Unify Account.
 <br/><br/> **Possible causes** 
 <br/> You have provided blank Customer billing name
 <br/><br/> **Possible solutions**
 <br/> Either edit the Customer billing name in store or change your QB Sync settings for creating new customers. If the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 10078
-**Message** <br/> Error while creating new contact: Xero Sync failed. The order can not be posted to Xero as the Customer billing name is sent empty. You can either edit the Customer billing name in store or change your Xero Sync settings for creating new contacts in eCC Cloud Account.
+**Message** <br/> Error while creating new contact: Xero Sync failed. The order can not be posted to Xero as the Customer billing name is sent empty. You can either edit the Customer billing name in store or change your Xero Sync settings for creating new contacts in Unify Account.
 <br/><br/> **Possible causes** 
 <br/> You have provided blank Customer billing name
 <br/><br/> **Possible solutions**
@@ -483,7 +483,7 @@ The details of all the possible Internal Error Codes is as given below.
 <br/> Usually the error messages received from Accounting System are self-explanatory and include possible solution in the error message itself. Please follow the instructions given in the error message. If there is no instruction given in the error message or if the error persists, please contact us to figure out what has happened and how to fix it! Note the time of the error and what you were trying to do when it occurred!
 
 ## 20061
-**Message** <br/> Unable to find your eCC Cloud account. Please contact Support: support@webgility.com or (877) 753-5373 ext.3.
+**Message** <br/> Unable to find your Unify account. Please contact Support: support@webgility.com or (877) 753-5373 ext.3.
 
 ## 20083
-**Message** <br/> You have reached the maximum limit for downloading orders into your eCC Cloud Trial account. Please purchase a paid subscription account to continue downloading. For any assistance, please reach us at support@webgility.com or (877) 753-5373 ext.3.
+**Message** <br/> You have reached the maximum limit for downloading orders into your Unify Trial account. Please purchase a paid subscription account to continue downloading. For any assistance, please reach us at support@webgility.com or (877) 753-5373 ext.3.
